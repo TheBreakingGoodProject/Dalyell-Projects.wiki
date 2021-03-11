@@ -1,9 +1,11 @@
 # Co-Designing Online Learning Processes
 
 ## Tasks and timelines
-[tasks](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Tasks)
+[Tasks](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Tasks)
 
-[timeline](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Project-timeline)
+[Timeline](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Project-timeline)
 
 ## Outputs
-[paper](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Paper-abstract)
+[How to guides](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/How-to-guides)
+
+[Research paper](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Paper-abstract)
