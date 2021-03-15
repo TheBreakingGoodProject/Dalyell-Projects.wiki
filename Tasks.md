@@ -30,11 +30,11 @@ Once you have completed the challenges, reflect on your journal. How has you lea
 
 **_Task 2 should be completed in weeks 5 and 6._**
 
-**_Task 3:_** In the final task you will take what you now know about the way in which people learn and process information putting it to work to create a new resource that will improve the challenges and make them easier for anyone to take on.
+**_Task 3:_** In the final task you will take what you now know about the way in which people learn and process information putting it to work to create a new resource that will improve the challenges and make them easier for anyone to take on. More details on this task and the expected outcome is available [here](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/How-to-guides).
 
 **_Task 3 should be completed in weeks 7 and 8._**
 
-In _**week 9**_ you will write a summary of the findings from this project and how this fits in with the current literature in this area of research. We hope that from your research we will be able to submit a paper for publication of which you will all be invited to be co-authors of. After all, you've put in a lot of hard work! In this week, we will be exploring how to write up your findings in a manner suitable for an academic paper.
+In _**week 9**_ you will write a summary of the findings from this project and how this fits in with the current literature in this area of research. We hope that from your research we will be able to submit a paper for publication of which you will all be invited to be co-authors of. After all, you've put in a lot of hard work! In this week, we will be exploring how to write up your findings in a manner suitable for an academic paper. More details on the envisioned research paper is available [here](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Paper-abstract).
 
 In _**weeks 10 and 11**_ you will have time to prepare your final presentation and do a couple of practice run throughs with the project supervisors and group leaders.
 
