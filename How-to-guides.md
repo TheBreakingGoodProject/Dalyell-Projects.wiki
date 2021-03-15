@@ -1,1 +1,4 @@
-TBD
+One of the goals of the _Co-Designing Online Learning Processes_ project is to improve E$$ENTIAL MEDICINE$ and to help future participants get the most out of their experiences. This will be done by harnessing students new understanding of the ways in which people learn through their participation in the challenges and creating new resource that will improve the challenges and facilitate future participation and learning.
+
+These resources will be developed in teams of 2, will be public facing (posted as part of E$$ENTIAL MEDICINE$ challenges) and be created in the format of "how to" guides, explaining to detail one aspect of the challenges and how participants can enhance their experiences and learning through them. Format and layout of the "how to" guides is flexible and can include audio, video, text, flow chart or any other communication media. The "how to" guides should be accompanied by an internal document explaining the rational behind its development, when/where it should be used and any recommendations for changing existing challenges or adding new ones.
+
