@@ -1,6 +1,6 @@
 Throughout this project there are 3 major tasks that you will complete. Details for each of these tasks are listed below.
 
-**_Task 1:_** Complete the [E$$ential Medicine$ challenges](https://redcap.sydney.edu.au/surveys/?s=97FP7T34MK) and document the process in your GitHub journal (this should be completed in your own journal under the [issues tab](https://github.com/TheBreakingGoodProject/Dalyell-Projects/issues)). You should each complete the whole set of challenges for 5 of the essential medicines listed below and that are available from the drop down in the challenges (note there is no drop down tab in the News Flash challenge). You should start with a medicine and work your way through the challenges before moving on to the next medicine.
+**_Task 1:_** Complete the [E$$ential Medicine$ challenges](https://redcap.sydney.edu.au/surveys/?s=3TDEPCCCJK) and document the process in your GitHub journal (this should be completed in your own journal under the [issues tab](https://github.com/TheBreakingGoodProject/Dalyell-Projects/issues)). You should each complete the whole set of challenges for 5 of the essential medicines listed below and that are available from the drop down in the challenges (note there is no drop down tab in the News Flash challenge). You should start with a medicine and work your way through the challenges before moving on to the next medicine.
 1. medroxyprogesterone acetate
 2. carbetocin
 3. clozapine
