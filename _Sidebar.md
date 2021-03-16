@@ -2,9 +2,9 @@
 
 ## Background information
 
-[reflective writing](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Reflective-writing)
+[Reflective writing](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Reflective-writing)
 
-[learning dimensions]
+[Learning dimensions](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Learning-dimensions)
 
 ## Tasks and timelines
 [Tasks](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Tasks)
