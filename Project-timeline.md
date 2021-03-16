@@ -3,7 +3,7 @@ To make this project easier for students to follow, and to make sure all its tas
 **Week 2 -** Familiarize yourself with GitHub, read the [GitHub How-To Guide](https://github.com/TheBreakingGoodProject/GitHub-How-To-Guide), create your own user and write an introduction post in the [issues tab](https://github.com/TheBreakingGoodProject/Dalyell-Projects/issues)
 
 **Week 3-4 -** Complete the E$$ential Medicine$ challenges and document the process in your GitHub journal. The journal should include detailed explanations of: 
-* What you have done (e.g. what search terms you used, how you determined which website to use etc.)
+* What you have done (e.g. what search terms you used? How you determined which website to use? You can check out this [blog](https://www.breakinggoodproject.com/blog/2020/6/22/cycloserine-is-available-but-is-it-accessible?rq=cycloserine) for some inspiration)
 * What you have learned in each step of the process
 * self reflection on the process
 
