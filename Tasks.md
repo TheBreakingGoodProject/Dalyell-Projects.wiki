@@ -1,7 +1,7 @@
 Throughout this project there are 3 major tasks that you will complete. Details for each of these tasks are listed below.
 
 ### Task 1:
-Complete the  [E$$ential Medicine$ challenges](https://redcap.sydney.edu.au/surveys/?s=3TDEPCCCJK)  and document the process in your GitHub journal (this should be completed in your own journal under the  [issues tab](https://github.com/TheBreakingGoodProject/Dalyell-Projects/issues) ). You should each complete the whole set of challenges for 5 of the essential medicines listed below and that are available from the drop down in the challenges (note there is no drop down tab in the News Flash challenge). You should start with a medicine and work your way through the challenges before moving on to the next medicine.
+Complete the  [E$$ential Medicine$ challenges](https://redcap.sydney.edu.au/surveys/?s=3TDEPCCCJK)  and document the process in your GitHub journal (this should be completed in your own journal under the [issues tab](https://github.com/TheBreakingGoodProject/Dalyell-Projects/issues)). You should each complete the whole set of challenges for 5 of the essential medicines listed below and that are available from the drop down in the challenges (note there is no drop down tab in the News Flash challenge). You should start with a medicine and work your way through the challenges before moving on to the next medicine.
 
 1. medroxyprogesterone acetate
 2. carbetocin
@@ -31,7 +31,7 @@ The journal should include detailed explanations of:
 * What you have learned in each step of the process. This could be new knowledge,  a new understanding into how a system works, external factor that influence science or any else you’ve learned or experienced. 
 * Self reflection on the process. 
 
-For more insight on reflective writing visit the wiki page on (reflective writing).
+For more insight on reflective writing visit the wiki page on [reflective writing](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Reflective-writing).
 
 Once you have finished the challenges for one medicine repeat this process for the next medicine again taking detailed notes in your journal.
 
