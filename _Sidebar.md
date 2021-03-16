@@ -1,5 +1,10 @@
 # Co-Designing Online Learning Processes
 
+##background information
+[reflective writing](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Reflective-writing)
+
+[learning dimensions]
+
 ## Tasks and timelines
 [Tasks](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Tasks)
 
