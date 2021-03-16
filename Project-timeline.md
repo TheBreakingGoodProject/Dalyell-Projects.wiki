@@ -1,6 +1,6 @@
 To make this project easier for students to follow, and to make sure all its tasks are completed by the end of the semester, we have created a project timeline indicating our expectations. 
 
-**Week 2 -** Familiarize yourself with GitHub, read the [GitHub How-To Guide](https://github.com/TheBreakingGoodProject/GitHub-How-To-Guide), create your own user and write an introduction post in the [issues tab](https://github.com/TheBreakingGoodProject/Dalyell-Projects/issues)
+**Week 2 -** Familiarize yourself with GitHub, read the [GitHub How-To Guide](https://github.com/TheBreakingGoodProject/GitHub-How-To-Guide), create your own user and write an introduction post in the [issues tab](https://github.com/TheBreakingGoodProject/Dalyell-Projects/issues). Set up a watch (in the top right hand corner of the page) on this repository to ensure that you get email notifications when new things happen.
 
 **Week 3-4 -** Complete the E$$ential Medicine$ challenges and document the process,your learning and reflections in your GitHub journal.
 
