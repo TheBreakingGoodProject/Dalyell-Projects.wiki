@@ -9,6 +9,8 @@ _This video provides a brief introduction to reflective writing at university, i
 
 https://www.youtube.com/watch?v=N2qZX3M_9MY
 
+The University of Edinburgh also has a great [in-depth description of each of the elements of the cycle](https://www.ed.ac.uk/reflection/reflectors-toolkit/reflecting-on-experience/gibbs-reflective-cycle).
+
 ### Additional References:
 
 Gibbs, G. 1998. Learning by doing a guide to teaching and learning methods. London. _Further Education Unit._
