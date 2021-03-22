@@ -9,3 +9,5 @@ Caltone, M.P. (2010). [Handbook of Lifelong Learning Developments](https://www.w
 Falk, J.H., and Dierking, L.D. (2012). [Lifelong Science Learning for Adults: The Role of Free-Choice Experiences](https://link.springer.com/chapter/10.1007/978-1-4020-9041-7_70). In Second International Handbook of Science Education, B.J. Fraser, K. Tobin, and C.J. McRobbie, eds. (Springer Science & Business Media), pp. 1063–1079.
 
 Phillips, T., Porticella, N., Constas, M., & Bonney, R. (2018). [A framework for articulating and measuring individual learning outcomes from participation in citizen science](https://theoryandpractice.citizenscienceassociation.org/article/10.5334/cstp.126/). Citizen Science: Theory and Practice, 3(2).
+
+Feel free to read more about the topic and suggest references for the group
