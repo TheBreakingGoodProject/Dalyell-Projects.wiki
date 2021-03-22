@@ -11,7 +11,7 @@
 
 [Timeline](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Project-timeline)
 
-[Week 5 Individual-performance-assignment](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Individual-performance-assignment-(week-5-))
+[Week 5 Individual performance assignment](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Individual-performance-assignment-(week-5-))
 
 ## Outputs
 ['How to' guides](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/How-to-guides)
