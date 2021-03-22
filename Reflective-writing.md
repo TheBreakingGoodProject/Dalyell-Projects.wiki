@@ -5,9 +5,13 @@ The process of reflecting writing includes describing and processing information
 
 <img width="800" src="https://user-images.githubusercontent.com/61669512/112067664-87991080-8bbc-11eb-91fd-a4888b1b1963.png">
 
-_This video provides a brief introduction to reflective writing at university, including what it is and how to approach it:_
+~~
+
+_**This video provides a brief introduction to reflective writing at university, including what it is and how to approach it:**_
 
 https://www.youtube.com/watch?v=N2qZX3M_9MY
+
+
 
 The University of Edinburgh also has a great [in-depth description of each of the elements of the cycle](https://www.ed.ac.uk/reflection/reflectors-toolkit/reflecting-on-experience/gibbs-reflective-cycle).
 
