@@ -1,5 +1,3 @@
-# Co-Designing Online Learning Processes
-
 ## Background information
 
 [Reflective writing](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Reflective-writing)
