@@ -23,7 +23,7 @@ Self, Peer and Literature Review of Learning Processes
 ## Week 5 (6 Sept - 10 Sept 2021)
 Improvements and Implementation
 * Task 2:
-* Submit [Week 5 Assignment](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Individual-performance-assignment-(week-5-)) **Due Day Sept xx 11:59 PM**
+* Submit [Week 5 Assignment](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Individual-performance-assignment-(week-5-)) **Due Day xx Sept 11:59 PM**
 
 ## Week 6 (13 Sept - 17 Sept 2021)
 Improvements and Implementation
@@ -51,16 +51,10 @@ How to communicate science with different audiences
 * Preparing your showcase presentation.
 
 ## Week 11 (25 Oct - 29 Oct 2021)
-* Practice run through and feedback on your showcase presentation.
+* Practice run through and feedback on your showcase presentation
 
 ## Week 12 (1 Nov - 5 Nov 2021)
-* Present your work at the showcase event!
+* Present your work at the showcase event! 🎉 
 
 ## Week 13 (8 Nov - 12 Nov 2021)
-* Final Dalyell report due (Group report).
-
-
-**Week 7-8 -** Team up with one other participant to whom you found common grounds and create a [How to guides](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/How-to-guides) that will improve the challenges and make them easier for other to participate in and learn from.
-
-
-
+* Submit Final Dalyell Report (Group report) **Due Day xx Nov 11:59 PM**
