@@ -7,11 +7,15 @@
 [Learning dimensions](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Learning-dimensions)
 
 ## Tasks and timelines
-[Tasks](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Tasks)
-
 [Timeline](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Project-timeline)
 
+Task 1
+
 [Week 5 Individual performance assignment](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Individual-performance-assignment-(week-5-))
+
+Task 2
+
+Task 3
 
 ## Outputs
 ['How to' guides](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/How-to-guides)
