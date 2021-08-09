@@ -17,3 +17,6 @@
 ['How to' guides](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/How-to-guides)
 
 [Research paper](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Paper-abstract)
+
+## Previous Work
+[Semester 1, 2021](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Semester-1,-2021)
