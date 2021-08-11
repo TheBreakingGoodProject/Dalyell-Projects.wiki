@@ -4,7 +4,7 @@
 
 [Learning dimensions](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Learning-dimensions)
 
-## Tasks and timelines
+## Timeline and Tasks
 [Timeline](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Project-timeline)
 
 [Task 1](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Task-1)
