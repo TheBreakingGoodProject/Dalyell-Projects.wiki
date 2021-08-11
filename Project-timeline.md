@@ -28,7 +28,7 @@ Resource Improvements
 ## Week 6 (13 Sept - 17 Sept 2021)
 Resource Improvements
 * Task 2:
-* Workshop 3:
+* Workshop 3: Improvements and Implementation
 
 ## Week 7 (20 Sept - 24 Sept 2021)
 Implementation into Qualtrics (Group Task)
@@ -39,7 +39,7 @@ Enjoy the week off 😃
 
 ## Week 8 (4 Oct - 8 Oct 2021)
 Data Visualisation and Database Construction
-* Workshop 4: 
+* Workshop 4: Data Visualisation and Database Construction
 * Task 3:
 
 ## Week 9 (11 Oct - 15 Oct 2021)
@@ -58,6 +58,7 @@ How to communicate science with different audiences
 
 ## Week 12 (1 Nov - 5 Nov 2021)
 * Present your work at the showcase event Monday 1 Nov! 🎉 
+* Submit draft of final report to Yaela and Kymberley **Due Fri 5 Nov 11:59 PM**
 
 ## Week 13 (8 Nov - 12 Nov 2021)
-* Submit Final Dalyell Report (Group report) **Due Day xx Nov 11:59 PM**
+* Submit Final Dalyell Report (Group report) **Due Thurs 11 Nov 11:59 PM**
