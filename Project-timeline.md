@@ -28,10 +28,11 @@ Improvements and Implementation
 ## Week 6 (13 Sept - 17 Sept 2021)
 Improvements and Implementation
 * Task 2:
+* Workshop 3:
 
 ## Week 7 (20 Sept - 24 Sept 2021)
-Improvements and Implementation
-* Task 2:
+Data Visualisation and Database Construction
+* Task 3:
 
 ## Semester Break (27 Sept - 1 Oct 2021)
 If you are behind use this week to catch up. If you are all up to date, enjoy the week off 😃 
