@@ -36,7 +36,7 @@ Resource Improvements
 ## Week 7 (20 Sept - 24 Sept 2021)
 Implementation into Qualtrics (Group Task)
 * Complete Part 2 of Task 2
-* Submit [Task 2](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Task-2) - **Due Fri 8 Oct 11:59 PM**
+* Submit Task 2 - **Due Fri 8 Oct 11:59 PM**
 
 ## Semester Break (27 Sept - 1 Oct 2021)
 Enjoy the week off 😃
