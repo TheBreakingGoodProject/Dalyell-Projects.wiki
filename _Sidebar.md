@@ -11,9 +11,9 @@
 
 [Week 5 Individual performance assignment](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Individual-performance-assignment-(week-5-))
 
-Task 2
+[Task 2](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Task-2)
 
-Task 3
+[Task 3](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Task-3)
 
 ## Outputs
 ['How to' guides](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/How-to-guides)
