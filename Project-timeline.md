@@ -21,26 +21,26 @@ Self, Peer and Literature Review of Learning Processes
 * Workshop 2: Group Discussion on Learning Processes
 
 ## Week 5 (6 Sept - 10 Sept 2021)
-Improvements and Implementation
+Resource Improvements
 * Task 2:
-* Submit [Week 5 Assignment](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Individual-performance-assignment-(week-5-)) **Due Day xx Sept 11:59 PM**
+* Submit [Week 5 Assignment](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Individual-performance-assignment-(week-5-)) **Due Fri 10 Sept 11:59 PM**
 
 ## Week 6 (13 Sept - 17 Sept 2021)
-Improvements and Implementation
+Resource Improvements
 * Task 2:
 * Workshop 3:
 
 ## Week 7 (20 Sept - 24 Sept 2021)
-Data Visualisation and Database Construction
-* Task 3:
+Implementation into Qualtrics (Group Task)
+* Submit [Task 2](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/How-to-guides) **Due Fri 8 Oct 11:59 PM**
 
 ## Semester Break (27 Sept - 1 Oct 2021)
-If you are behind use this week to catch up. If you are all up to date, enjoy the week off 😃 
+Enjoy the week off 😃
 
 ## Week 8 (4 Oct - 8 Oct 2021)
 Data Visualisation and Database Construction
+* Workshop 4: 
 * Task 3:
-* Submit [Task 2](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/How-to-guides) **Due Wed 6 Oct 11:59 PM**
 
 ## Week 9 (11 Oct - 15 Oct 2021)
 Data Visualisation and Database Construction
@@ -48,14 +48,14 @@ Data Visualisation and Database Construction
 
 ## Week 10 (18 Oct - 22 Oct 2021)
 How to communicate science with different audiences
-* Workshop 3: Science Communication - presented by A/Prof Alice Motion
+* Workshop 5: Science Communication - presented by A/Prof Alice Motion
 * Preparing your showcase presentation.
 
 ## Week 11 (25 Oct - 29 Oct 2021)
 * Practice run through and feedback on your showcase presentation
 
 ## Week 12 (1 Nov - 5 Nov 2021)
-* Present your work at the showcase event! 🎉 
+* Present your work at the showcase event Monday 1 Nov! 🎉 
 
 ## Week 13 (8 Nov - 12 Nov 2021)
 * Submit Final Dalyell Report (Group report) **Due Day xx Nov 11:59 PM**
