@@ -48,6 +48,8 @@ Data Visualisation and Database Construction
 
 ## Week 10 (18 Oct - 22 Oct 2021)
 How to communicate science with different audiences
+* Task 3:
+* Submit Task 3 **Due Fri 22 Oct 11:50 PM**
 * Workshop 5: Science Communication - presented by A/Prof Alice Motion
 * Preparing your showcase presentation.
 
