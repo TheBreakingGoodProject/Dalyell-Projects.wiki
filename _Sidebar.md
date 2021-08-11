@@ -7,7 +7,7 @@
 ## Tasks and timelines
 [Timeline](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Project-timeline)
 
-Task 1
+[Task 1](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Task-1)
 
 [Week 5 Individual performance assignment](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Individual-performance-assignment-(week-5-))
 
