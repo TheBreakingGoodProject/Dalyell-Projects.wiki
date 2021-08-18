@@ -13,7 +13,7 @@ Project Introduction
 
 ## Week 3 (23 Aug - 27 Aug 2021)
 The E$$ENTIAL MEDICINE$ Challenges
-* Task 1: Complete your reflective journal and the E$$ENTIAL MEDICINE$ Challenges for **5 medicines**.
+* Task 1: Complete your reflective journal and the E$$ENTIAL MEDICINE$ Challenges for **5 medicines** - **Due Fri 27 Aug 11:59 PM**
 * Submit a URL to your reflective journal on Canvas. Note this is **not** the GitHub journal you've been working on for Task 1 - **Due Wed 25 Aug 11:59 PM**
 
 ## Week 4 (30 Aug - 3 Sept 2021)
@@ -36,7 +36,7 @@ Resource Improvements
 ## Week 7 (20 Sept - 24 Sept 2021)
 Implementation into Qualtrics (Group Task)
 * Complete Part 2 of Task 2
-* Submit Task 2 - **Due Fri 8 Oct 11:59 PM**
+* Submit Task 2 - **Due Fri 24 Sep 11:59 PM**
 
 ## Semester Break (27 Sept - 1 Oct 2021)
 Enjoy the week off 😃
@@ -55,7 +55,7 @@ Communicating Science
 * Workshop 5: Science Communication - presented by A/Prof Alice Motion
 * Preparing your showcase presentation
 * Finish up Task 3
-* Submit Task 3 via email to Yaela and Kymberley - **Due Fri 22 Oct 11:50 PM**
+* Submit Task 3 via email to Yaela and Kymberley - **Due Fri 22 Oct 11:59 PM**
 
 ## Week 11 (25 Oct - 29 Oct 2021)
 Communicating Science
