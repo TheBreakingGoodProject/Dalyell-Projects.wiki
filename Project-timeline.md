@@ -25,7 +25,7 @@ Self, Peer and Literature Review of Learning Processes
 ## Week 5 (6 Sept - 10 Sept 2021)
 Resource Improvements
 * Start [Task 2](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Task-2)
-* Submit [Introductory Report/Project Overview](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Individual-performance-assignment-(week-5-)) - **Due Fri 10 Sept 11:59 PM**
+* Submit [Introductory Report/Project Overview](https://github.com/TheBreakingGoodProject/Dalyell-Projects/wiki/Introductory-Report-Project-Overview-(Due-week-5-)) - **Due Fri 10 Sept 11:59 PM**
 
 ## Week 6 (13 Sept - 17 Sept 2021)
 Resource Improvements
