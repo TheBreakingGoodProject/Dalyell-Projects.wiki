@@ -12,4 +12,9 @@ Falk, J.H., and Dierking, L.D. (2012). [Lifelong Science Learning for Adults: Th
 
 Phillips, T., Porticella, N., Constas, M., & Bonney, R. (2018). [A framework for articulating and measuring individual learning outcomes from participation in citizen science](https://theoryandpractice.citizenscienceassociation.org/article/10.5334/cstp.126/). Citizen Science: Theory and Practice, 3(2).
 
+### Additional Resources
+Stylinski, C. D., Peterman, K., Phillips, T., Linhart, J., & Becker-Klein, R. (2020). [Assessing science inquiry skills of citizen science volunteers: a snapshot of the field](https://www.tandfonline.com/doi/abs/10.1080/21548455.2020.1719288). International Journal of Science Education, Part B, 10(1), 77-92.
+
+Roche, J., et al. (2020). [Citizen science, education, and learning: challenges and opportunities](https://www.frontiersin.org/articles/10.3389/fsoc.2020.613814/full). Frontiers in Sociology, 5, 110
+
 Feel free to read more about the topic and suggest references for the group
